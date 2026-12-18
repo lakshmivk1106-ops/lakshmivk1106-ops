@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="275" viewBox="0 0 900 275" role="img" aria-labelledby="title desc">
+  <title id="title">Venkata Lakshmi K</title>
+  <desc id="desc">Senior Data Analytics Analyst. Burgundy banner with an abstract chart.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#190f18"/><stop offset=".52" stop-color="#44152c"/><stop offset="1" stop-color="#751f46"/>
+    </linearGradient>
+    <linearGradient id="area" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ff9abd" stop-opacity=".42"/><stop offset="1" stop-color="#ff9abd" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#ffe1eb" stroke-opacity=".13"/></pattern>
+    <style>
+    .halo{transform-origin:747px 117px}
+    @media (prefers-reduced-motion:no-preference) {
+      .halo{animation:pulse 5s ease-in-out infinite}
+      .trace{animation:reveal 1.5s ease-out both}
+      @keyframes pulse{0%,100%{opacity:.35;transform:scale(.95)}50%{opacity:.8;transform:scale(1.07)}}
+      @keyframes reveal{from{stroke-dasharray:290;stroke-dashoffset:290}to{stroke-dasharray:290;stroke-dashoffset:0}}
+    }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="273" rx="19" fill="url(#bg)" stroke="#ad5c7a" stroke-width="2"/>
+  <rect x="10" y="10" width="880" height="255" rx="13" fill="none" stroke="#eeaabe" opacity=".25"/>
+  <path d="M38 49h17" stroke="#ff9abd" stroke-width="2"/><circle cx="63" cy="49" r="3" fill="#ff9abd"/>
+  <text x="76" y="54" fill="#ffd2e1" font-size="17" font-weight="700" letter-spacing="2.2" font-family="Arial,sans-serif">HEALTHCARE ANALYTICS  /  BUSINESS INTELLIGENCE</text>
+  <text x="39" y="124" fill="#fff0f3" font-size="54" font-weight="700" font-family="Georgia,serif">Venkata Lakshmi K</text>
+  <text x="43" y="166" fill="#ffd2e1" font-size="23" font-weight="600" font-family="Arial,sans-serif">Senior Data Analytics Analyst</text>
+  <path d="M44 194h496" stroke="#f392b0" stroke-opacity=".45"/>
+  <text x="43" y="224" fill="#fff0f3" font-size="16" font-family="Arial,sans-serif">Dashboards. Reliable metrics. Reporting automation.</text>
+  <g>
+    <rect x="618" y="65" width="234" height="145" rx="13" fill="#210e1b" fill-opacity=".5" stroke="#e291af" stroke-opacity=".58"/>
+    <path d="M630 79h210v116H630z" fill="url(#grid)"/>
+    <circle class="halo" cx="747" cy="117" r="54" fill="none" stroke="#e991ac" stroke-opacity=".44"/>
+    <path d="M632 172L672 155L704 166L747 117L780 137L814 109L838 91V195H632Z" fill="url(#area)"/>
+    <path class="trace" d="M632 172L672 155L704 166L747 117L780 137L814 109L838 91" fill="none" stroke="#ff9abd" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="747" cy="117" r="5" fill="#fff0f3"/><circle cx="838" cy="91" r="5" fill="#fff0f3"/>
+    <text x="619" y="234" fill="#ffd2e1" font-size="12" letter-spacing="1.5" font-family="Arial,sans-serif">REPORTING  ·  DATA QUALITY</text>
+  </g>
+</svg>
