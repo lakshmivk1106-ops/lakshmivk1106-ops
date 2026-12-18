@@ -9,9 +9,15 @@ I work in healthcare analytics and business intelligence, with a focus on dashbo
 
 ## Tools & focus
 
+<img src="./skills-cards.svg" width="100%" alt="Burgundy skill cards: query and model, visualize and report, integrate and validate"/>
+
+<details><summary>Read the skills as text</summary>
+
 | Query & model | Visualize & report | Integrate & validate |
 | :--- | :--- | :--- |
 | SQL · Python · Snowflake · SQL Server | Power BI · Tableau · Sigma · KPI design | ETL · SSIS · Data reconciliation · Regression testing |
+
+</details>
 
 ## Featured project
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-labelledby="skills-title">
+<title id="skills-title">Tools and focus: query and modeling, visualization, data integration and validation</title>
+<defs><linearGradient id="card" x2="100%" y2="100%"><stop stop-color="#28131f"/><stop offset="1" stop-color="#551831"/></linearGradient></defs>
+<g fill="url(#card)" stroke="#9d5270"><rect x="1" y="1" width="287" height="182" rx="16"/><rect x="306" y="1" width="287" height="182" rx="16"/><rect x="611" y="1" width="287" height="182" rx="16"/></g>
+<g fill="#f5a8c1" font-family="Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="2"><text x="22" y="35">01 / DATA</text><text x="327" y="35">02 / BUSINESS INTELLIGENCE</text><text x="632" y="35">03 / DATA QUALITY</text></g>
+<g fill="#fff1f4" font-family="Georgia,serif" font-weight="700" font-size="23"><text x="22" y="73">Query &amp; model</text><text x="327" y="73">Visualize &amp; report</text><text x="632" y="73">Integrate &amp; validate</text></g>
+<path d="M22 94h244M327 94h244M632 94h244" stroke="#b36080" stroke-opacity=".7"/>
+<g fill="#fce3ea" font-family="Arial,sans-serif" font-size="17">
+<text x="22" y="122">SQL · Python</text><text x="22" y="150">Snowflake · SQL Server</text>
+<text x="327" y="122">Power BI · Tableau</text><text x="327" y="150">Sigma · KPI design</text>
+<text x="632" y="122">ETL · SSIS · Reconciliation</text><text x="632" y="150">Regression testing</text>
+</g>
+</svg>
